@@ -53,7 +53,7 @@ The brothers argued for a long time and finally decided to split up. Each of the
 
 Those who agreed with Bashuk travelled north. They plundered the remnants of neighbouring civilisations and adopted a nomadic way of life. That's how the Steppe Ogres came to be.
 
-**Bychy Tumen**
+**Bull Tumen**
 
 In the Great Steppe they saw vast plains untouched by war and huge herds of giant woolly bulls. The goats and cows the Ogres had taken with them were no match for them. It became clear that in order to survive on the steppe, the Ogres had to tame these bulls. And Bashuk did it! He fenced the biggest bull and split its skull with a blow of his club. Then the earth opened up and the treacherous God-Bull appeared to the ogres, who this time appeared in the form of a mighty red bull with shining horns and a back as big as a hill. 
 
