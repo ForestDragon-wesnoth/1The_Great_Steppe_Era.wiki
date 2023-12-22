@@ -1,1 +1,1 @@
-.
+[Bull Tumen](https://github.com/ForestDragon-wesnoth/1The_Great_Steppe_Era/wiki/Bull-Tumen)
