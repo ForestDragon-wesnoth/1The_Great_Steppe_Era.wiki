@@ -20,7 +20,7 @@ In addition to multiplayer battles, the Bull Tumen can be found in the Ogres Cru
 
 **History**
 
-The Ogres are an ancient people who formed in the eastern hills of Irdia back in **Primordial times. 
+The Ogres are an ancient people who formed in the eastern hills of Irdia back in **primordial times**. 
 Until the end of the Age of Terror, the Ogres lived in herds and had a primitive hunting economy. The religion of the ancient Ogres was shamanism, based on the worship of Beast Beasts, and social relations were poorly developed. Even after the God-Bull defeated the Dragon and taught the ancient peoples warfare, the Ogres resisted the new trends and continued to honour the Beast Beasts, many of which were destroyed by the Dragon and transformed in the minds of the Ogres into spirits of mountains, forests, hills, spirits of hunting and everything that made up the Ogre economy. 
 
 It was not until the more passional neighbours became a real threat and the first slave states came close to the Ogre hills that the Ogres united under the rule of a leader, nicknamed the First, for grey antiquity has not preserved his name. The country of the Ogres occupied the entire territory of the Tooth Mountains, bumping up against the Great Steppe in the North, and the Kaganate in the South. The First Chief made the former tribal leaders his nobles, and began to pursue a policy that in that savage era was limited to settling tribal disputes and raiding neighbours. Though the Ogres learnt warfare later than other races, it was to their liking: by virtue of their enormous stature and inordinate strength, the ancient Ogres easily defeated tribes like themselves, half-naked and armed with primitive clubs, and captured slaves, who were then eaten in a victory feast. 
